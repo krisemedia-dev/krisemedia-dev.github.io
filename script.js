@@ -15,19 +15,18 @@ const PROJECTS = [
     ]
   },
   {
-    id: "annelise",
-    name: "Annelise",
+    id: "human",
+    name: "Human",
     category: "app",
-    subtitle: "On-device wellness coach",
-    summary: "Private daily reflection running entirely on your iPhone.",
+    subtitle: "Original writing, no noise",
+    summary: "Invitation-only mobile space for original text.",
     status: "Live",
     live: true,
-    platform: "iOS",
-    image: "assets/annelise-hero.webp",
+    platform: "iOS & Android",
+    image: "assets/human-hero.webp",
     links: [
-      { label: "App Store", href: "https://apps.apple.com/app/id6825962480", primary: true },
-      { label: "Website", href: "https://annelise-app.web.app" },
-      { label: "Privacy", href: "https://annelise-app.web.app/privacy" }
+      { label: "App Store", href: "https://apps.apple.com/app/id6846256704", primary: true },
+      { label: "Website", href: "https://human-krise-mobile.web.app" }
     ]
   },
   {
@@ -77,18 +76,19 @@ const PROJECTS = [
     ]
   },
   {
-    id: "human",
-    name: "Human",
+    id: "annelise",
+    name: "Annelise",
     category: "app",
-    subtitle: "Original writing, no noise",
-    summary: "Invitation-only mobile space for original text.",
+    subtitle: "On-device wellness coach",
+    summary: "Private daily reflection running entirely on your iPhone.",
     status: "Live",
     live: true,
-    platform: "iOS & Android",
-    image: "assets/human-hero.webp",
+    platform: "iOS",
+    image: "assets/annelise-hero.webp",
     links: [
-      { label: "App Store", href: "https://apps.apple.com/app/id6846256704", primary: true },
-      { label: "Website", href: "https://human-krise-mobile.web.app" }
+      { label: "App Store", href: "https://apps.apple.com/app/id6825962480", primary: true },
+      { label: "Website", href: "https://annelise-app.web.app" },
+      { label: "Privacy", href: "https://annelise-app.web.app/privacy" }
     ]
   },
   {
