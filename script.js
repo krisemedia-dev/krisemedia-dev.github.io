@@ -1,50 +1,5 @@
 const PROJECTS = [
   {
-    id: "wyre",
-    name: "Wyre",
-    category: "game",
-    subtitle: "Tactical FPS for Mac",
-    summary: "5v5 and 1v1 close-quarters shooter built natively for Apple silicon across five arenas.",
-    status: "Coming Soon",
-    live: false,
-    platform: "macOS",
-    image: "assets/wyre-hero.webp",
-    gallery: [
-      { src: "assets/wyre-hero.webp", label: "Key Art" },
-      { src: "assets/wyre-kuro.webp", label: "Kuro House" },
-      { src: "assets/wyre-snow.webp", label: "Snow Lion" },
-      { src: "assets/wyre-cape.webp", label: "Cape Relay" },
-      { src: "assets/wyre-overgrowth.webp", label: "Overgrowth" },
-      { src: "assets/wyre-faultline.webp", label: "Faultline" }
-    ],
-    links: [
-      { label: "Website", href: "https://wyre-online-krise.web.app", primary: true },
-      { label: "Support", href: "https://wyre-online-krise.web.app/support" },
-      { label: "Privacy", href: "https://wyre-online-krise.web.app/privacy" }
-    ]
-  },
-  {
-    id: "aerithal",
-    name: "Aerithal",
-    category: "game",
-    subtitle: "Living voxel adventure",
-    summary: "Explore five realms, build, sail, and face colossal bosses solo or over LAN.",
-    status: "Live",
-    live: true,
-    platform: "iOS & macOS",
-    image: "assets/aerithal-hero.webp",
-    gallery: [
-      { src: "assets/aerithal-hero.webp", label: "Overworld" },
-      { src: "assets/aerithal-glowdeep.webp", label: "The Glowdeep" },
-      { src: "assets/aerithal-skyreach.webp", label: "Skyreach" },
-      { src: "assets/aerithal-pyrrhax.webp", label: "Ember Reach" }
-    ],
-    links: [
-      { label: "App Store", href: "https://apps.apple.com/app/id6838527951", primary: true },
-      { label: "Privacy", href: "https://krisemedia-dev.github.io/aerithal-legal/" }
-    ]
-  },
-  {
     id: "arther-camera",
     name: "Arther Camera",
     category: "app",
@@ -107,17 +62,33 @@ const PROJECTS = [
     ]
   },
   {
+    id: "life",
+    name: "Life",
+    category: "app",
+    subtitle: "Your day. In order.",
+    summary: "Minimal personal command center for calendar, tasks, and budget.",
+    status: "Live",
+    live: true,
+    platform: "iOS",
+    image: "assets/life-hero.webp",
+    links: [
+      { label: "App Store", href: "https://apps.apple.com/app/id6792840395", primary: true },
+      { label: "Privacy", href: "https://krisemedia-dev.github.io/life-command-center-legal/" }
+    ]
+  },
+  {
     id: "human",
     name: "Human",
     category: "app",
     subtitle: "Original writing, no noise",
     summary: "Invitation-only mobile space for original text.",
-    status: "Beta",
-    live: false,
+    status: "Live",
+    live: true,
     platform: "iOS & Android",
     image: "assets/human-hero.webp",
     links: [
-      { label: "Website", href: "https://human-krise-mobile.web.app", primary: true }
+      { label: "App Store", href: "https://apps.apple.com/app/id6846256704", primary: true },
+      { label: "Website", href: "https://human-krise-mobile.web.app" }
     ]
   },
   {
@@ -135,31 +106,48 @@ const PROJECTS = [
     ]
   },
   {
-    id: "life",
-    name: "Life",
-    category: "app",
-    subtitle: "Your day. In order.",
-    summary: "Minimal personal command center for calendar, tasks, and budget.",
-    status: "In Review",
-    live: false,
-    platform: "iOS",
-    image: "assets/life-hero.webp",
-    links: [
-      { label: "Privacy", href: "https://krisemedia-dev.github.io/life-command-center-legal/" }
-    ]
-  },
-  {
-    id: "no-slop-wallpapers",
-    name: "No-Slop Wallpapers",
-    category: "app",
-    subtitle: "Real photography for Mac",
-    summary: "Wallpaper marketplace built for real photographers, with zero AI imagery.",
+    id: "wyre",
+    name: "Wyre",
+    category: "game",
+    subtitle: "Tactical FPS for Mac",
+    summary: "5v5 and 1v1 close-quarters shooter built natively for Apple silicon across five arenas.",
     status: "Coming Soon",
     live: false,
     platform: "macOS",
-    image: "assets/noslop-hero.webp",
+    image: "assets/wyre-hero.webp",
+    gallery: [
+      { src: "assets/wyre-hero.webp", label: "Kuro Approach" },
+      { src: "assets/wyre-kuro.webp", label: "Kuro House" },
+      { src: "assets/wyre-snow.webp", label: "Snow Lion" },
+      { src: "assets/wyre-cape.webp", label: "Cape Relay" },
+      { src: "assets/wyre-overgrowth.webp", label: "Overgrowth" },
+      { src: "assets/wyre-faultline.webp", label: "Faultline" }
+    ],
     links: [
-      { label: "Website", href: "https://no-slop-wallpapers.web.app", primary: true }
+      { label: "Website", href: "https://wyre-online-krise.web.app", primary: true },
+      { label: "Support", href: "https://wyre-online-krise.web.app/support" },
+      { label: "Privacy", href: "https://wyre-online-krise.web.app/privacy" }
+    ]
+  },
+  {
+    id: "aerithal",
+    name: "Aerithal",
+    category: "game",
+    subtitle: "Living voxel adventure",
+    summary: "Explore five realms, build, sail, and face colossal bosses solo or over LAN.",
+    status: "Live",
+    live: true,
+    platform: "iOS & macOS",
+    image: "assets/aerithal-hero.webp",
+    gallery: [
+      { src: "assets/aerithal-hero.webp", label: "Overworld" },
+      { src: "assets/aerithal-glowdeep.webp", label: "The Glowdeep" },
+      { src: "assets/aerithal-skyreach.webp", label: "Skyreach" },
+      { src: "assets/aerithal-pyrrhax.webp", label: "Ember Reach" }
+    ],
+    links: [
+      { label: "App Store", href: "https://apps.apple.com/app/id6838527951", primary: true },
+      { label: "Privacy", href: "https://krisemedia-dev.github.io/aerithal-legal/" }
     ]
   }
 ];

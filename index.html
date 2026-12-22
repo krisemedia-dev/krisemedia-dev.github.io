@@ -39,28 +39,28 @@
 
         <div class="filter-bar" role="tablist" aria-label="Filter projects">
           <button class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all">All</button>
-          <button class="filter-btn" role="tab" aria-selected="false" data-filter="game">Games</button>
           <button class="filter-btn" role="tab" aria-selected="false" data-filter="app">Apps</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="game">Games</button>
         </div>
       </div>
     </section>
 
     <section id="work" class="catalog">
       <div class="container">
+        <div class="catalog-group" data-group="app">
+          <div class="group-header">
+            <h2 class="group-title">Apps</h2>
+            <span class="group-count">07</span>
+          </div>
+          <div class="project-grid" id="grid-apps"></div>
+        </div>
+
         <div class="catalog-group" data-group="game">
           <div class="group-header">
             <h2 class="group-title">Games</h2>
             <span class="group-count">02</span>
           </div>
           <div class="project-grid" id="grid-games"></div>
-        </div>
-
-        <div class="catalog-group" data-group="app">
-          <div class="group-header">
-            <h2 class="group-title">Apps</h2>
-            <span class="group-count">08</span>
-          </div>
-          <div class="project-grid" id="grid-apps"></div>
         </div>
       </div>
     </section>
