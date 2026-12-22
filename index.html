@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>K.Rise.Media</title>
+  <meta name="description" content="Independent apps and games by Keegan Porter.">
+  <meta property="og:title" content="K.Rise.Media">
+  <meta property="og:description" content="Independent apps and games by Keegan Porter.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/favicon.png">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="K.Rise.Media Home">
+        <img src="assets/k-crest.png" alt="" class="brand-crest" width="20" height="32">
+        <span class="brand-name">K.Rise.Media</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="mailto:k.rise.media@gmail.com">Contact</a>
+        <a href="https://github.com/krisemedia-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-inner">
+        <img src="assets/k-crest.png" alt="K.Rise.Media crest" class="hero-crest" width="44" height="71">
+        <h1 class="hero-title">K.Rise.Media</h1>
+        <p class="hero-subtitle">Apps and games by Keegan Porter.</p>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter projects">
+          <button class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all">All</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="game">Games</button>
+          <button class="filter-btn" role="tab" aria-selected="false" data-filter="app">Apps</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="catalog">
+      <div class="container">
+        <div class="catalog-group" data-group="game">
+          <div class="group-header">
+            <h2 class="group-title">Games</h2>
+            <span class="group-count">02</span>
+          </div>
+          <div class="project-grid" id="grid-games"></div>
+        </div>
+
+        <div class="catalog-group" data-group="app">
+          <div class="group-header">
+            <h2 class="group-title">Apps</h2>
+            <span class="group-count">08</span>
+          </div>
+          <div class="project-grid" id="grid-apps"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-left">K.Rise.Media &middot; Idaho Falls, ID</p>
+      <div class="footer-links">
+        <a href="mailto:k.rise.media@gmail.com">k.rise.media@gmail.com</a>
+        <a href="https://www.instagram.com/k.rise.media/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://github.com/krisemedia-dev" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span class="footer-year">&copy; 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="modal-backdrop" id="modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-sheet">
+      <button class="modal-close" id="modal-close" aria-label="Close">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+          <path d="M4 4L14 14M14 4L4 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <div class="modal-media">
+        <img id="modal-img" src="" alt="">
+        <button class="modal-nav modal-prev" id="modal-prev" aria-label="Previous project">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M11 4L6 9L11 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+        <button class="modal-nav modal-next" id="modal-next" aria-label="Next project">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M7 4L12 9L7 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-thumbs" id="modal-thumbs" hidden></div>
+
+      <div class="modal-body">
+        <div class="modal-meta">
+          <div>
+            <h3 class="modal-title" id="modal-title"></h3>
+            <p class="modal-summary" id="modal-summary"></p>
+          </div>
+          <div class="modal-badges">
+            <span class="status-pill" id="modal-status"></span>
+            <span class="platform-pill" id="modal-platform"></span>
+          </div>
+        </div>
+        <div class="modal-actions" id="modal-actions"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
